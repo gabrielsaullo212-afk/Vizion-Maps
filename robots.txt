@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vizionmaps.com.br/sitemap.xml
