@@ -5,7 +5,8 @@ var S=[
 {t:"Google Meu Negócio",s:"R$ 297",d:"Seu perfil completo no Maps e na busca, criado do zero ou corrigido.",b:["Categorias e serviços cadastrados","Fotos, horários e área de atendimento","Orientação para pedir avaliações"],u:"pagamento único",p:"297",m:"Olá! Quero meu negócio no Google Maps.",c:"Aparecer no Maps"},
 {t:"Identidade visual",s:"a partir de R$ 197",d:"Logo e artes que passam confiança em qualquer tela.",b:["Logo profissional","Paleta de cores e fontes","Artes para redes sociais"],u:"a partir de",p:"197",m:"Olá! Quero criar a identidade visual da minha marca.",c:"Criar minha marca"},
 {t:"Tráfego pago",s:"R$ 497 por mês",d:"Anúncios para quem já está procurando o que você vende.",b:["Campanhas por região","Anúncios que levam ao WhatsApp","Relatório simples todo mês"],u:"gestão por mês, a partir de",p:"497",m:"Olá! Quero saber mais sobre tráfego pago.",c:"Quero anunciar"},
-{t:"Site Premium",s:"R$ 1.200 por ano · Novo",d:"O site completo para quem quer mais: blog, galeria, SEO avançado e suporte prioritário.",b:["Blog incluído","Galeria de fotos e vídeos","SEO avançado","Integração com Instagram e Facebook","Atualizações mensais e suporte prioritário","Mais páginas que o site normal"],u:"por ano",p:"1.200",m:"Olá! Quero saber mais sobre o Site Premium.",c:"Quero o Premium"}];
+{t:"Site Premium",s:"R$ 1.200 por ano · Novo",d:"O site completo para quem quer mais: blog, galeria, SEO avançado e suporte prioritário.",b:["Blog incluído","Galeria de fotos e vídeos","SEO avançado","Integração com Instagram e Facebook","Atualizações mensais e suporte prioritário","Mais páginas que o site normal"],u:"por ano",p:"1.200",m:"Olá! Quero saber mais sobre o Site Premium.",c:"Quero o Premium"},
+{t:"Gestão de redes sociais",s:"R$ 600 por mês · Novo",d:"Seu negócio postando todo dia no Facebook, Instagram e TikTok, sem você parar o que está fazendo.",b:["3 postagens por dia com imagens","Promoções e produtos em destaque","Facebook, Instagram e TikTok","Conteúdo com a cara da sua marca"],u:"por mês",p:"600",m:"Olá! Quero saber mais sobre gestão de redes sociais.",c:"Quero nas redes"}];
 var tabs=document.getElementById("tabs"),panel=document.getElementById("panel");
 function show(i){
 Array.prototype.forEach.call(tabs.children,function(b,k){b.setAttribute("aria-selected",k===i)});
@@ -14,7 +15,7 @@ panel.className="panel";void panel.offsetWidth;panel.className="panel swap";
 panel.innerHTML="<div><h3>"+x.t+"</h3><p style='margin-top:.7rem'>"+x.d+"</p></div><ul>"+x.b.map(function(l){return"<li>"+l+"</li>"}).join("")+"</ul><div class='price'><small>"+x.u+"</small><b><em>R$</em>"+x.p+"</b></div><div><a class='btn' target='_blank' rel='noopener' href='"+W+encodeURIComponent(x.m)+"'>"+x.c+"</a></div>";
 }
 Array.prototype.forEach.call(tabs.children,function(b,i){b.onclick=function(){show(i)}});
-var words=["Sites","Google Maps","Identidade visual","Tráfego pago","Site Premium","WhatsApp","Todo o Brasil"],h="";
+var words=["Sites","Google Maps","Identidade visual","Tráfego pago","Site Premium","Redes sociais","WhatsApp","Todo o Brasil"],h="";
 for(var r=0;r<4;r++)words.forEach(function(w){h+="<span>"+w+"</span>"});
 document.getElementById("mq").innerHTML=h;
 
