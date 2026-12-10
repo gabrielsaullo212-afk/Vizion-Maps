@@ -60,10 +60,10 @@ section{padding-block:clamp(4rem,9vw,7.5rem)}
 .price b em{font:600 1.6rem var(--d);font-style:normal;color:var(--yel);margin-right:.3rem}
 .panel.swap>*{animation:fade .45s both}
 @keyframes fade{from{opacity:0;transform:translateY(10px)}}
-.steps{list-style:none;margin:3.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;position:relative;counter-reset:s}
+.steps{list-style:none;margin:3.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;position:relative}
 .steps::before{content:"";position:absolute;left:0;right:0;top:1.35rem;height:2px;background:linear-gradient(90deg,var(--gold),var(--line))}
-.steps li{position:relative;counter-increment:s;padding-top:4rem}
-.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:2.7rem;height:2.7rem;border-radius:50%;background:var(--bg);border:2px solid var(--gold);display:grid;place-items:center;font:700 1.1rem var(--d);color:var(--yel)}
+.steps li{position:relative;padding-top:2.6rem}
+.steps li::before{content:"";position:absolute;top:1.35rem;left:0;width:14px;height:14px;margin-top:-6px;border-radius:50%;background:var(--gold)}
 .steps p{color:var(--mu);margin-top:.5rem;font-size:.98rem}
 .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem;margin-top:3rem}
 .bx{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:1.8rem}
