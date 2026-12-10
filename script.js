@@ -13,8 +13,7 @@ var x=S[i];
 panel.className="panel";void panel.offsetWidth;panel.className="panel swap";
 panel.innerHTML="<div><h3>"+x.t+"</h3><p style='margin-top:.7rem'>"+x.d+"</p></div><ul>"+x.b.map(function(l){return"<li>"+l+"</li>"}).join("")+"</ul><div class='price'><small>"+x.u+"</small><b><em>R$</em>"+x.p+"</b></div><div><a class='btn' target='_blank' rel='noopener' href='"+W+encodeURIComponent(x.m)+"'>"+x.c+"</a></div>";
 }
-S.forEach(function(x,i){var b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.setAttribute("aria-selected","false");b.innerHTML=x.t+"<small>"+x.s+"</small>";b.onclick=function(){show(i)};tabs.appendChild(b)});
-panel.innerHTML="<div><h3>Escolha um serviço</h3><p style='margin-top:.7rem'>Toque em um serviço ao lado para ver o que está incluído e o valor.</p></div>";
+Array.prototype.forEach.call(tabs.children,function(b,i){b.onclick=function(){show(i)}});
 var words=["Sites","Google Maps","Identidade visual","Tráfego pago","Site Premium","WhatsApp","Todo o Brasil"],h="";
 for(var r=0;r<4;r++)words.forEach(function(w){h+="<span>"+w+"</span>"});
 document.getElementById("mq").innerHTML=h;
