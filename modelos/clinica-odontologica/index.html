@@ -42,10 +42,10 @@ header{position:sticky;top:36px;z-index:40;background:rgba(255,255,255,.92);back
 .hero-card p{color:#B9C6DA;font-size:14.5px;margin-bottom:22px}
 .step{display:flex;gap:14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.12)}
 .step:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
-.step-num{flex:none;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:16px}
-.step:nth-child(3) .step-num{background:var(--blue);color:#fff}
-.step:nth-child(4) .step-num{background:var(--lime);color:var(--navy)}
-.step:nth-child(5) .step-num{background:var(--yellow);color:var(--navy)}
+
+.step:nth-child(3) 
+.step:nth-child(4) 
+.step:nth-child(5) 
 .step strong{display:block;color:#fff;font-family:'Plus Jakarta Sans',sans-serif;font-size:15.5px}
 .step span{color:#B9C6DA;font-size:13.5px}
 section{padding:72px 0}
@@ -62,7 +62,7 @@ section{padding:72px 0}
 .how{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .steps-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .flow-step{border:1px dashed #C7D3E4;border-radius:var(--radius);padding:28px}
-.flow-step .n{font-family:'Plus Jakarta Sans',sans-serif;font-size:44px;font-weight:800;color:var(--blue);opacity:.25;line-height:1}
+.flow-step 
 .flow-step h3{margin:12px 0 8px;font-size:19px}
 .flow-step p{color:var(--muted);font-size:14.5px}
 .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
@@ -124,9 +124,9 @@ footer{background:var(--navy);color:#8FA1B8;padding:36px 0;font-size:14px;border
     <div class="hero-card" aria-label="Passos do atendimento">
       <h3>Seu atendimento em 3 passos</h3>
       <p>Do primeiro contato ao plano de tratamento, sem surpresa.</p>
-      <div class="step"><span class="step-num">1</span><div><strong>Consulta</strong><span>Conversa inicial e avaliação da saúde bucal.</span></div></div>
-      <div class="step"><span class="step-num">2</span><div><strong>Diagnóstico</strong><span>Explicação clara do que foi encontrado.</span></div></div>
-      <div class="step"><span class="step-num">3</span><div><strong>Tratamento</strong><span>Plano feito para o seu caso, no seu ritmo.</span></div></div>
+      <div class="step"><div><strong>Consulta</strong><span>Conversa inicial e avaliação da saúde bucal.</span></div></div>
+      <div class="step"><div><strong>Diagnóstico</strong><span>Explicação clara do que foi encontrado.</span></div></div>
+      <div class="step"><div><strong>Tratamento</strong><span>Plano feito para o seu caso, no seu ritmo.</span></div></div>
     </div>
   </div>
 </section>
@@ -157,9 +157,9 @@ footer{background:var(--navy);color:#8FA1B8;padding:36px 0;font-size:14px;border
       <p>Você sempre sabe em que etapa está e o que vem depois.</p>
     </div>
     <div class="steps-flow">
-      <div class="flow-step"><span class="n">01</span><h3>Consulta</h3><p>Você conta o que sente e o que espera. Fazemos a avaliação inicial e ouvimos tudo com calma.</p></div>
-      <div class="flow-step"><span class="n">02</span><h3>Diagnóstico</h3><p>Explicamos o que foi encontrado, em linguagem simples, e apresentamos as opções de tratamento.</p></div>
-      <div class="flow-step"><span class="n">03</span><h3>Tratamento</h3><p>Com o plano definido, marcamos as sessões no seu ritmo, com acompanhamento em cada etapa.</p></div>
+      <div class="flow-step"><h3>Consulta</h3><p>Você conta o que sente e o que espera. Fazemos a avaliação inicial e ouvimos tudo com calma.</p></div>
+      <div class="flow-step"><h3>Diagnóstico</h3><p>Explicamos o que foi encontrado, em linguagem simples, e apresentamos as opções de tratamento.</p></div>
+      <div class="flow-step"><h3>Tratamento</h3><p>Com o plano definido, marcamos as sessões no seu ritmo, com acompanhamento em cada etapa.</p></div>
     </div>
   </div>
 </section>
