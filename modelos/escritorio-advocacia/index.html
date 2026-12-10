@@ -1,130 +1,320 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Advocacia Almeida & Costa — Escritório de advocacia | Modelo Vizion Maps</title><meta name="description" content="Modelo de site demonstrativo da Vizion Maps para escritório de advocacia. Site sob medida a partir de R$ 497."><style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-:root {
-  --bg: #0A0F1E; --bg2: #101A33; --card: rgba(255,255,255,.035);
-  --a1: #FFC800; --a2: #2E7CF6; --a3: #FFFFFF;
-  --text: #F5F7FA; --muted: #A8B0BE; --line: rgba(255,255,255,.09);
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advocacia Almeida &amp; Costa — Modelo demonstrativo Vizion Maps</title>
+<meta name="description" content="Modelo demonstrativo de site clássico para escritório de advocacia, criado pela Vizion Maps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--dourado:#FFC800;--azul:#2E7CF6;--bg:#0A1128;--bg2:#101A3A;--texto:#F4F1E8;--muted:#B9C0D8;--linha:rgba(255,255,255,.16)}
+body{font-family:'Jost',sans-serif;background:var(--bg);color:var(--texto);line-height:1.75;font-weight:300}
+a{text-decoration:none;color:inherit}
+h1,h2,h3{font-family:'Marcellus',serif;font-weight:400}
+.selo-demo{position:sticky;top:0;z-index:50;background:var(--dourado);color:#0A1128;text-align:center;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:.6rem 1rem}
+.selo-demo span{border:1px solid #0A1128;border-radius:99px;padding:.1rem .6rem;margin-left:.5rem;letter-spacing:.04em;text-transform:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.4rem}
+/* ---------- TOPO ---------- */
+header.topo{border-bottom:1px solid var(--linha)}
+.topo-interno{max-width:1080px;margin:0 auto;padding:1.4rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+.marca{text-align:center;line-height:1.2}
+.marca .sigla{font-family:'Marcellus',serif;font-size:1.5rem;letter-spacing:.18em}
+.marca .sigla em{font-style:normal;color:var(--dourado)}
+.marca small{display:block;font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
+nav.menu{display:flex;gap:2.2rem;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+nav.menu a:hover{color:var(--dourado)}
+.btn-quero{display:inline-block;background:var(--dourado);color:#0A1128;font-weight:600;font-size:.9rem;letter-spacing:.06em;padding:.75rem 1.5rem;border-radius:2px}
+.btn-quero:hover{background:#ffd83d}
+/* ---------- HERO CLÁSSICO ---------- */
+.hero{max-width:1080px;margin:0 auto;padding:4.5rem 1.4rem 4rem;text-align:center;position:relative}
+.hero::before,.hero::after{content:"";display:block;width:64px;height:1px;background:var(--dourado);margin:0 auto 1.6rem}
+.hero::after{margin:1.8rem auto 0}
+.hero .selo-atendimento{display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--dourado);border-radius:99px;padding:.45rem 1.2rem;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dourado);margin-bottom:1.6rem}
+.hero .selo-atendimento .ponto{width:8px;height:8px;border-radius:50%;background:var(--dourado)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.15}
+.hero h1 em{font-style:normal;color:var(--dourado)}
+.hero p{max-width:640px;margin:1.4rem auto 2rem;color:var(--muted);font-size:1.08rem}
+.hero .acoes{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-fantasma{display:inline-block;border:1px solid var(--texto);color:var(--texto);font-weight:500;font-size:.9rem;letter-spacing:.06em;padding:.75rem 1.5rem;border-radius:2px}
+.btn-fantasma:hover{border-color:var(--dourado);color:var(--dourado)}
+.hero .principios{display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--linha)}
+.hero .principios div{text-align:center}
+.hero .principios b{font-family:'Marcellus',serif;font-size:1.25rem;display:block;font-weight:400}
+.hero .principios span{font-size:.8rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+/* ---------- SEÇÕES ---------- */
+section.bloco{max-width:1080px;margin:0 auto;padding:3.5rem 1.4rem}
+.cabecalho{text-align:center;margin-bottom:2.4rem}
+.cabecalho .rotulo{font-size:.75rem;letter-spacing:.32em;text-transform:uppercase;color:var(--dourado);font-weight:500}
+.cabecalho h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:.6rem 0 .8rem;line-height:1.2}
+.cabecalho p{color:var(--muted);max-width:560px;margin:0 auto}
+.cabecalho .linha{width:48px;height:1px;background:var(--dourado);margin:1.4rem auto 0}
+/* ---------- ACORDEÃO ---------- */
+.acordeao{border-top:1px solid var(--linha)}
+.item-acordeao{border-bottom:1px solid var(--linha)}
+.botao-acordeao{width:100%;background:none;border:0;color:var(--texto);font-family:'Marcellus',serif;font-size:1.3rem;text-align:left;padding:1.3rem .4rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.botao-acordeao:hover{color:var(--dourado)}
+.botao-acordeao .mais{font-family:'Jost',sans-serif;font-size:1.6rem;color:var(--dourado);transition:transform .25s;flex-shrink:0}
+.item-acordeao.aberto .mais{transform:rotate(45deg)}
+.conteudo-acordeao{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.conteudo-acordeao p{padding:0 .4rem 1.5rem;color:var(--muted);max-width:720px}
+.conteudo-acordeao ul{padding:0 .4rem 1.5rem 1.6rem;color:var(--muted)}
+.conteudo-acordeao li{margin-bottom:.3rem}
+/* ---------- EQUIPE ---------- */
+.equipe-grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.membro{background:var(--bg2);border:1px solid var(--linha);border-radius:2px;padding:2rem 1.6rem;text-align:center}
+.membro .monograma{width:84px;height:84px;margin:0 auto 1.2rem;border:1px solid var(--dourado);border-radius:50%;display:grid;place-items:center;font-family:'Marcellus',serif;font-size:1.7rem;color:var(--dourado)}
+.membro h3{font-size:1.35rem}
+.membro .cargo{color:var(--dourado);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;margin:.4rem 0 .8rem}
+.membro p{color:var(--muted);font-size:.93rem}
+/* ---------- FORMULÁRIO ---------- */
+.form-box{background:var(--bg2);border:1px solid var(--linha);border-radius:2px;padding:2.5rem 2rem;max-width:720px;margin:0 auto}
+.form-box h3{font-size:1.5rem;text-align:center}
+.form-box .sub{text-align:center;color:var(--muted);margin:.5rem 0 1.8rem;font-size:.95rem}
+.form-linha{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.35rem;color:var(--muted)}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--linha);border-radius:2px;color:var(--texto);font-family:'Jost',sans-serif;font-size:1rem;padding:.8rem 1rem;margin-bottom:1.1rem}
+input:focus,select:focus,textarea:focus{outline:1px solid var(--dourado);border-color:var(--dourado)}
+textarea{resize:vertical;min-height:120px}
+.form-box button{width:100%;border:0;background:var(--dourado);color:#0A1128;font-family:'Jost',sans-serif;font-weight:600;font-size:1rem;letter-spacing:.08em;padding:.95rem;border-radius:2px;cursor:pointer}
+.form-box button:hover{background:#ffd83d}
+.form-ok{display:none;text-align:center;padding:2rem 0}
+.form-ok h3{color:var(--dourado)}
+.form-ok p{color:var(--muted);margin-top:.6rem}
+/* ---------- COMO FUNCIONA ---------- */
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:passo}
+.passo{border-top:1px solid var(--dourado);padding-top:1.4rem}
+.passo .n{font-family:'Marcellus',serif;font-size:2.2rem;color:var(--dourado)}
+.passo h3{font-size:1.25rem;margin:.4rem 0}
+.passo p{color:var(--muted);font-size:.95rem}
+/* ---------- VIZION MAPS ---------- */
+.vizion{background:var(--bg2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.vizion-interno{max-width:1080px;margin:0 auto;padding:3.5rem 1.4rem;text-align:center}
+.vizion h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.2}
+.vizion h2 em{font-style:normal;color:var(--dourado)}
+.vizion p{color:var(--muted);max-width:560px;margin:1rem auto 1.6rem}
+.vizion-precos{display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.vizion-precos b{font-family:'Marcellus',serif;font-size:1.4rem;display:block;font-weight:400}
+.vizion-precos span{font-size:.82rem;color:var(--muted)}
+footer{max-width:1080px;margin:0 auto;padding:2.5rem 1.4rem 3rem;text-align:center;color:var(--muted);font-size:.88rem}
+footer .sigla{font-family:'Marcellus',serif;font-size:1.2rem;letter-spacing:.18em;color:var(--texto)}
+footer a{color:var(--dourado);font-weight:500}
+@media(max-width:720px){
+  nav.menu{display:none}
+  .form-linha{grid-template-columns:1fr}
+  .form-box{padding:1.8rem 1.2rem}
 }
-html { scroll-behavior: smooth; }
-body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif; line-height: 1.6; overflow-x: hidden; }
-a { color: inherit; text-decoration: none; }
-img, svg { display: block; }
-.container { width: min(1120px, 92%); margin: 0 auto; }
-/* topo */
-.topbar { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-.topbar .container { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-.logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; letter-spacing: .2px; }
-.logo .mark { width: 38px; height: 38px; border-radius: 12px; background: linear-gradient(135deg, var(--a1), var(--a2)); display: grid; place-items: center; color: #06101f; }
-.logo .mark svg { width: 22px; height: 22px; }
-.nav { display: flex; gap: 26px; font-size: .95rem; color: var(--muted); }
-.nav a:hover { color: var(--text); }
-.btn { display: inline-flex; align-items: center; gap: 9px; padding: 13px 24px; border-radius: 999px; font-weight: 700; font-size: .98rem; border: 1px solid transparent; cursor: pointer; transition: transform .18s ease, box-shadow .18s ease; }
-.btn svg { width: 19px; height: 19px; }
-.btn:hover { transform: translateY(-2px); }
-.btn-primary { background: linear-gradient(135deg, var(--a1), var(--a2)); color: #0a0f1c; box-shadow: 0 10px 30px -10px var(--a1); }
-.btn-ghost { border-color: var(--line); color: var(--text); background: rgba(255,255,255,.03); }
-.btn-sm { padding: 10px 18px; font-size: .92rem; }
-.badge-demo { display: inline-flex; align-items: center; gap: 7px; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--a1); border: 1px solid color-mix(in srgb, var(--a1) 45%, transparent); background: color-mix(in srgb, var(--a1) 9%, transparent); padding: 7px 13px; border-radius: 999px; }
-.badge-demo::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--a1); }
-/* hero */
-.hero { padding: 84px 0 70px; position: relative; }
-.hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(640px 320px at 85% -10%, color-mix(in srgb, var(--a1) 22%, transparent), transparent 65%), radial-gradient(520px 300px at 0% 110%, color-mix(in srgb, var(--a2) 16%, transparent), transparent 65%); pointer-events: none; }
-.hero h1 { font-size: clamp(2.4rem, 5.4vw, 4.1rem); line-height: 1.05; font-weight: 800; letter-spacing: -1.5px; margin: 20px 0 18px; }
-.hero h1 em { font-style: normal; background: linear-gradient(90deg, var(--a1), var(--a2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.hero p.lead { font-size: 1.18rem; color: var(--muted); max-width: 560px; }
-.hero .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
-.kicker { font-size: .85rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--a2); }
-.hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; position: relative; }
-.hero-center { text-align: center; position: relative; }
-.hero-center p.lead { margin: 0 auto; }
-.hero-center .cta-row { justify-content: center; }
-.visual { position: relative; border-radius: 28px; background: linear-gradient(150deg, var(--bg2), color-mix(in srgb, var(--a1) 16%, var(--bg2))); border: 1px solid var(--line); min-height: 380px; display: grid; place-items: center; overflow: hidden; }
-.visual .big-icon { width: 170px; height: 170px; color: var(--a1); opacity: .95; filter: drop-shadow(0 18px 40px color-mix(in srgb, var(--a1) 45%, transparent)); }
-.visual .big-icon svg { width: 100%; height: 100%; }
-.visual .ring { position: absolute; width: 300px; height: 300px; border-radius: 50%; border: 1px dashed color-mix(in srgb, var(--a1) 40%, transparent); animation: spin 26s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
-.chip { position: absolute; background: rgba(10,14,24,.85); border: 1px solid var(--line); border-radius: 14px; padding: 10px 15px; font-size: .86rem; font-weight: 600; backdrop-filter: blur(6px); box-shadow: 0 14px 30px -12px rgba(0,0,0,.7); }
-.chip b { color: var(--a1); }
-.chip-1 { top: 26px; left: 22px; }
-.chip-2 { bottom: 28px; right: 22px; }
-/* marquee */
-.marquee { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; overflow: hidden; white-space: nowrap; background: var(--bg2); }
-.marquee span { display: inline-block; font-weight: 800; font-size: 1.05rem; letter-spacing: .14em; text-transform: uppercase; color: var(--a1); padding-right: 34px; animation: mq 22s linear infinite; }
-@keyframes mq { to { transform: translateX(-50%); } }
-/* seções */
-.section { padding: 78px 0; }
-.section.alt { background: var(--bg2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.sec-head { max-width: 640px; margin-bottom: 40px; }
-.sec-head.center { margin-left: auto; margin-right: auto; text-align: center; }
-.sec-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); line-height: 1.12; font-weight: 800; letter-spacing: -.8px; margin: 12px 0 10px; }
-.sec-head p { color: var(--muted); }
-.grid-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px 24px; transition: transform .18s ease, border-color .18s ease; }
-.card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--a1) 55%, transparent); }
-.card .ico { width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; background: linear-gradient(135deg, var(--a1), var(--a2)); color: #0a0f1c; margin-bottom: 16px; }
-.card .ico svg { width: 24px; height: 24px; }
-.card h3 { font-size: 1.12rem; margin-bottom: 6px; }
-.card p { color: var(--muted); font-size: .95rem; }
-.list-rows .row { display: flex; gap: 20px; align-items: flex-start; padding: 22px 4px; border-bottom: 1px solid var(--line); }
-.list-rows .num { font-size: 1.7rem; font-weight: 800; color: var(--a1); min-width: 52px; font-variant-numeric: tabular-nums; }
-.list-rows h3 { font-size: 1.18rem; margin-bottom: 4px; }
-.list-rows p { color: var(--muted); }
-.split-rows { display: grid; gap: 16px; }
-.split-row { display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; }
-.split-row .ico { width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: color-mix(in srgb, var(--a1) 16%, transparent); color: var(--a1); border: 1px solid color-mix(in srgb, var(--a1) 35%, transparent); }
-.split-row .ico svg { width: 28px; height: 28px; }
-.split-row h3 { font-size: 1.1rem; }
-.split-row p { color: var(--muted); font-size: .95rem; }
-.hscroll { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(250px, 1fr); gap: 16px; overflow-x: auto; padding-bottom: 10px; scroll-snap-type: x mandatory; }
-.hscroll .card { scroll-snap-align: start; }
-.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: step; }
-.step { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px 24px; position: relative; }
-.step::before { counter-increment: step; content: "0" counter(step); display: block; font-size: 2rem; font-weight: 800; color: var(--a1); margin-bottom: 10px; }
-.step h3 { margin-bottom: 6px; }
-.step p { color: var(--muted); font-size: .95rem; }
-.chips-row { display: flex; flex-wrap: wrap; gap: 10px; }
-.tag { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,.03); font-size: .92rem; font-weight: 600; }
-.tag b { color: var(--a1); }
-/* vizion */
-.vizion { background: linear-gradient(135deg, color-mix(in srgb, var(--a1) 20%, var(--bg2)), color-mix(in srgb, var(--a2) 16%, var(--bg2))); border: 1px solid color-mix(in srgb, var(--a1) 35%, transparent); border-radius: 26px; padding: 46px 42px; display: grid; grid-template-columns: 1.3fr .7fr; gap: 30px; align-items: center; }
-.vizion h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.15; font-weight: 800; margin: 10px 0 12px; }
-.vizion p { color: var(--muted); }
-.vizion .price { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 4px; }
-.vizion .price span { background: rgba(0,0,0,.28); border: 1px solid var(--line); padding: 9px 14px; border-radius: 12px; font-weight: 700; font-size: .95rem; }
-.vizion .price span b { color: var(--a1); }
-.vizion .cta-side { text-align: center; }
-.vizion .cta-side .btn { width: 100%; justify-content: center; }
-.vizion .cta-side small { display: block; margin-top: 12px; color: var(--muted); font-size: .86rem; }
-/* rodapé */
-footer { border-top: 1px solid var(--line); padding: 42px 0 34px; color: var(--muted); font-size: .92rem; }
-footer .foot-grid { display: flex; flex-wrap: wrap; gap: 26px; justify-content: space-between; align-items: flex-start; }
-footer strong { color: var(--text); }
-footer .demo-note { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .85rem; }
-/* reveal */
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
-.reveal.in { opacity: 1; transform: none; }
-/* responsivo */
-@media (max-width: 860px) {
-  .nav { display: none; }
-  .hero-grid, .vizion { grid-template-columns: 1fr; }
-  .grid-cards, .steps { grid-template-columns: 1fr; }
-  .hero { padding: 56px 0 48px; }
-  .visual { min-height: 300px; }
-  .vizion { padding: 32px 24px; }
-}
-</style></head><body><header class="topbar"><div class="container"><a class="logo" href="#"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7ZM17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6Z"/><path d="M8 21h8"/></svg></span>Advocacia Almeida & Costa</a><nav class="nav"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#vizion">Contato</a></nav><a class="btn btn-primary btn-sm" href="https://wa.me/5561981065713">Quero um site assim</a></div></header><section class="hero" id="inicio"><div class="container hero-grid"><div class="visual"><div class="ring"></div><div class="big-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7ZM17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6Z"/><path d="M8 21h8"/></svg></div><div class="chip chip-1">Atendimento <b>personalizado</b></div><div class="chip chip-2">Qualidade em <b>cada detalhe</b></div></div><div><span class="badge-demo">Modelo demonstrativo Vizion Maps</span><h1>Defesa e orientação <em>com confiança</em></h1><p class="lead">Atendimento jurídico claro, humano e comprometido com o seu caso.</p><div class="cta-row"><a class="btn btn-primary" href="https://wa.me/5561981065713"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4Zm-3.2 4.6c-.2 0-.5.1-.7.4-.3.4-.9 1-.9 2.3s.9 2.7 1.1 2.9c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.7 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3l-2.3-1.1c-.3-.1-.5-.2-.7.1-.2.4-.8 1-.9 1.1-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.5c-.3-.6-.5-.6-.7-.6Z"/></svg> Quero um site assim</a><a class="btn btn-ghost" href="#servicos">Ver serviços <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div></div></section><section class="section" id="servicos"><div class="container"><div class="sec-head"><span class="kicker">Serviços</span><h2>O que você encontra aqui</h2><p>Arraste para o lado e conheça os serviços do segmento.</p></div><div class="hscroll"><article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7ZM17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6Z"/><path d="M8 21h8"/></svg></div><h3>Direito civil</h3><p>Atendimento com atenção aos detalhes e qualidade em cada etapa do serviço.</p></article><article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7ZM17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6Z"/><path d="M8 21h8"/></svg></div><h3>Direito trabalhista</h3><p>Atendimento com atenção aos detalhes e qualidade em cada etapa do serviço.</p></article><article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7ZM17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6Z"/><path d="M8 21h8"/></svg></div><h3>Direito de família</h3><p>Atendimento com atenção aos detalhes e qualidade em cada etapa do serviço.</p></article><article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7ZM17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6Z"/><path d="M8 21h8"/></svg></div><h3>Direito do consumidor</h3><p>Atendimento com atenção aos detalhes e qualidade em cada etapa do serviço.</p></article><article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7ZM17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6Z"/><path d="M8 21h8"/></svg></div><h3>Contratos</h3><p>Atendimento com atenção aos detalhes e qualidade em cada etapa do serviço.</p></article><article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7ZM17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6Z"/><path d="M8 21h8"/></svg></div><h3>Consultoria jurídica</h3><p>Atendimento com atenção aos detalhes e qualidade em cada etapa do serviço.</p></article></div></div></section><section class="section alt"><div class="container"><div class="sec-head"><span class="kicker">Sobre</span><h2>Um espaço feito para você</h2><p>O Advocacia Almeida & Costa é um escritório de advocacia pensado para atender bem, com estrutura, organização e atenção a cada pessoa que chega. Aqui, cada detalhe foi planejado para que a sua experiência seja simples e agradável, do primeiro contato ao atendimento.</p></div></div></section><section class="section" id="vizion"><div class="container"><div class="vizion reveal"><div><span class="kicker">Feito pela Vizion Maps</span><h2>Quer um site assim para o seu negócio?</h2><p>A Vizion Maps cria sites sob medida e coloca o seu negócio no Google Maps, para ser encontrado por quem procura o que você oferece.</p><div class="price"><span>Site a partir de <b>R$ 497</b></span><span>Google Meu Negócio <b>R$ 297</b> (pagamento único)</span><span>Atendimento para <b>todo o Brasil</b></span></div></div><div class="cta-side"><a class="btn btn-primary" href="https://wa.me/5561981065713"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4Zm-3.2 4.6c-.2 0-.5.1-.7.4-.3.4-.9 1-.9 2.3s.9 2.7 1.1 2.9c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.7 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3l-2.3-1.1c-.3-.1-.5-.2-.7.1-.2.4-.8 1-.9 1.1-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.5c-.3-.6-.5-.6-.7-.6Z"/></svg> Quero um site assim</a><small>WhatsApp (61) 98106-5713 &nbsp;•&nbsp; vizionmaps.com.br</small></div></div></div></section><footer><div class="container"><div class="foot-grid"><div><strong>Advocacia Almeida & Costa</strong><br>Modelo de site demonstrativo</div><div>Vizion Maps<br><strong>vizionmaps.com.br</strong><br>WhatsApp (61) 98106-5713</div></div><p class="demo-note">Este site é um modelo demonstrativo da Vizion Maps. O negócio acima é fictício e serve apenas como exemplo de layout. Site sob medida a partir de R$ 497 — Google Meu Negócio R$ 297 (pagamento único) — atendimento para todo o Brasil.</p></div></footer>
+</style>
+</head>
+<body>
+
+<div class="selo-demo">Modelo demonstrativo Vizion Maps <span>Exemplo — não é um escritório real</span></div>
+
+<header class="topo">
+  <div class="topo-interno">
+    <div class="marca"><span class="sigla">Almeida <em>&amp;</em> Costa</span><small>Advocacia</small></div>
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="#areas">Áreas</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#consulta">Consulta</a>
+      <a href="#vizion">Vizion Maps</a>
+    </nav>
+    <a class="btn-quero" href="https://wa.me/5561981065713">Quero um site assim</a>
+  </div>
+</header>
+
+<section class="hero">
+  <span class="selo-atendimento"><span class="ponto"></span> Atendimento personalizado</span>
+  <h1>Defesa dos seus direitos <em>com seriedade e clareza.</em></h1>
+  <p>Um escritório de advocacia que escuta antes de falar: cada caso é analisado com atenção, em linguagem simples, do primeiro atendimento à conclusão.</p>
+  <div class="acoes">
+    <a class="btn-quero" href="#consulta">Agendar uma consulta</a>
+    <a class="btn-fantasma" href="#areas">Conhecer as áreas ↓</a>
+  </div>
+  <div class="principios">
+    <div><b>Escuta atenta</b><span>Primeiro o seu caso</span></div>
+    <div><b>Linguagem clara</b><span>Sem juridiquês</span></div>
+    <div><b>Sigilo total</b><span>Confidencialidade</span></div>
+  </div>
+</section>
+
+<section class="bloco" id="areas">
+  <div class="cabecalho">
+    <span class="rotulo">Áreas de atuação</span>
+    <h2>Como podemos ajudar você</h2>
+    <p>Toque em cada área para saber o que o escritório pode fazer pelo seu caso.</p>
+    <div class="linha"></div>
+  </div>
+  <div class="acordeao" id="acordeao">
+    <div class="item-acordeao">
+      <button class="botao-acordeao" type="button" aria-expanded="false">Direito Civil <span class="mais">+</span></button>
+      <div class="conteudo-acordeao">
+        <p>Questões do dia a dia que envolvem contratos, indenizações, responsabilidade civil e conflitos entre pessoas e empresas.</p>
+        <ul><li>Contratos e cobranças</li><li>Indenização por danos materiais e morais</li><li>Questões de consumo</li></ul>
+      </div>
+    </div>
+    <div class="item-acordeao">
+      <button class="botao-acordeao" type="button" aria-expanded="false">Direito de Família <span class="mais">+</span></button>
+      <div class="conteudo-acordeao">
+        <p>Assuntos sensíveis da vida familiar tratados com discrição e cuidado, buscando sempre a melhor solução para todos os envolvidos.</p>
+        <ul><li>Divórcio e união estável</li><li>Guarda e pensão alimentícia</li><li>Inventário e partilha de bens</li></ul>
+      </div>
+    </div>
+    <div class="item-acordeao">
+      <button class="botao-acordeao" type="button" aria-expanded="false">Direito Trabalhista <span class="mais">+</span></button>
+      <div class="conteudo-acordeao">
+        <p>Defesa de trabalhadores e orientação a empresas sobre direitos, deveres e relações de trabalho.</p>
+        <ul><li>Verbas rescisórias e horas extras</li><li>Reconhecimento de vínculo</li><li>Acordos e negociações</li></ul>
+      </div>
+    </div>
+    <div class="item-acordeao">
+      <button class="botao-acordeao" type="button" aria-expanded="false">Direito Empresarial <span class="mais">+</span></button>
+      <div class="conteudo-acordeao">
+        <p>Suporte jurídico para empresas de todos os portes, da abertura do negócio à gestão de contratos e conflitos comerciais.</p>
+        <ul><li>Contratos comerciais</li><li>Constituição e regularização de empresas</li><li>Recuperação de créditos</li></ul>
+      </div>
+    </div>
+    <div class="item-acordeao">
+      <button class="botao-acordeao" type="button" aria-expanded="false">Direito Previdenciário <span class="mais">+</span></button>
+      <div class="conteudo-acordeao">
+        <p>Orientação sobre benefícios do INSS, aposentadorias e revisões, com análise do histórico de contribuições.</p>
+        <ul><li>Aposentadoria por idade e por tempo de contribuição</li><li>Auxílio-doença e aposentadoria por invalidez</li><li>Revisão de benefícios</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" id="equipe">
+  <div class="cabecalho">
+    <span class="rotulo">Nossa equipe</span>
+    <h2>Quem vai cuidar do seu caso</h2>
+    <p>Advogados com atuação dedicada a cada área, trabalhando juntos quando o caso pede mais de uma especialidade.</p>
+    <div class="linha"></div>
+  </div>
+  <div class="equipe-grade">
+    <article class="membro">
+      <div class="monograma" aria-hidden="true">RA</div>
+      <h3>Dr. Ricardo Almeida</h3>
+      <p class="cargo">Sócio-fundador</p>
+      <p>Atua em Direito Civil e Empresarial, com foco em contratos e resolução de conflitos.</p>
+    </article>
+    <article class="membro">
+      <div class="monograma" aria-hidden="true">MC</div>
+      <h3>Dra. Mariana Costa</h3>
+      <p class="cargo">Sócia-fundadora</p>
+      <p>Atua em Direito de Família e Previdenciário, com atendimento próximo e cuidadoso.</p>
+    </article>
+    <article class="membro">
+      <div class="monograma" aria-hidden="true">FS</div>
+      <h3>Dr. Felipe Santos</h3>
+      <p class="cargo">Advogado associado</p>
+      <p>Atua em Direito Trabalhista, defendendo trabalhadores e orientando empresas.</p>
+    </article>
+  </div>
+</section>
+
+<section class="bloco">
+  <div class="cabecalho">
+    <span class="rotulo">Como funciona</span>
+    <h2>Do primeiro contato à solução</h2>
+    <p>Um caminho claro, para você saber exatamente o que esperar em cada etapa.</p>
+    <div class="linha"></div>
+  </div>
+  <div class="passos">
+    <div class="passo"><span class="n">I</span><h3>Primeira conversa</h3><p>Você conta o seu caso e o escritório escuta com atenção, sem compromisso.</p></div>
+    <div class="passo"><span class="n">II</span><h3>Análise do caso</h3><p>Os documentos são analisados e você recebe uma avaliação honesta das possibilidades.</p></div>
+    <div class="passo"><span class="n">III</span><h3>Plano de ação</h3><p>É definido o melhor caminho — acordo, negociação ou processo — com prazos e custos claros.</p></div>
+    <div class="passo"><span class="n">IV</span><h3>Acompanhamento</h3><p>Você acompanha cada etapa e recebe atualizações sempre que houver novidade.</p></div>
+  </div>
+</section>
+
+<section class="bloco" id="consulta">
+  <div class="cabecalho">
+    <span class="rotulo">Fale conosco</span>
+    <h2>Agende uma consulta</h2>
+    <p>Preencha o formulário e o escritório entrará em contato para marcar o melhor horário.</p>
+    <div class="linha"></div>
+  </div>
+  <div class="form-box">
+    <form id="formConsulta" novalidate>
+      <h3>Formulário de consulta</h3>
+      <p class="sub">Seus dados são tratados com sigilo e usados apenas para o retorno do contato.</p>
+      <div class="form-linha">
+        <div><label for="nome">Nome completo</label><input type="text" id="nome" placeholder="Seu nome" required></div>
+        <div><label for="telefone">Telefone / WhatsApp</label><input type="tel" id="telefone" placeholder="(00) 00000-0000" required></div>
+      </div>
+      <label for="email">E-mail</label>
+      <input type="email" id="email" placeholder="seu@email.com" required>
+      <label for="area">Área do seu caso</label>
+      <select id="area" required>
+        <option value="">Selecione uma área</option>
+        <option>Direito Civil</option>
+        <option>Direito de Família</option>
+        <option>Direito Trabalhista</option>
+        <option>Direito Empresarial</option>
+        <option>Direito Previdenciário</option>
+        <option>Outra área</option>
+      </select>
+      <label for="mensagem">Conte resumidamente o seu caso</label>
+      <textarea id="mensagem" placeholder="Descreva o que aconteceu e o que você precisa resolver." required></textarea>
+      <button type="submit">Enviar pedido de consulta</button>
+    </form>
+    <div class="form-ok" id="formOk">
+      <h3>Pedido enviado com sucesso</h3>
+      <p>Obrigado pelo contato. O escritório retornará em breve para agendar a sua consulta.</p>
+    </div>
+  </div>
+</section>
+
+<section class="vizion" id="vizion">
+  <div class="vizion-interno">
+    <h2>Quer um site clássico assim <em>para o seu escritório?</em></h2>
+    <p>A Vizion Maps cria sites sob medida e coloca a sua empresa no Google Maps. Atendimento em todo o Brasil.</p>
+    <div class="vizion-precos">
+      <div><b>A partir de R$ 497</b><span>Criação de sites sob medida</span></div>
+      <div><b>R$ 297</b><span>Google Meu Negócio — pagamento único</span></div>
+    </div>
+    <a class="btn-quero" href="https://wa.me/5561981065713">Quero um site assim</a>
+    <p style="margin-top:1.2rem;font-size:.9rem">WhatsApp: (61) 98106-5713 · vizionmaps.com.br</p>
+  </div>
+</section>
+
+<footer>
+  <p class="sigla">Almeida <em>&amp;</em> Costa</p>
+  <p style="margin-top:.8rem"><b>Advocacia Almeida &amp; Costa</b> — modelo demonstrativo criado pela <a href="https://vizionmaps.com.br">Vizion Maps</a>. Os nomes dos profissionais são exemplos genéricos de demonstração.</p>
+  <p>Site a partir de R$ 497 · Google Meu Negócio R$ 297 · WhatsApp (61) 98106-5713 · Todo o Brasil.</p>
+</footer>
+
 <script>
-document.querySelectorAll('.reveal').forEach(function(el){
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, {threshold: .12});
-  io.observe(el);
-});
-document.querySelectorAll('a[href^="#"]').forEach(function(a){
-  a.addEventListener('click', function(ev){
-    var t = document.querySelector(a.getAttribute('href'));
-    if(t){ ev.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+document.querySelectorAll(".botao-acordeao").forEach(function(botao){
+  botao.addEventListener("click",function(){
+    var item=botao.parentElement;
+    var conteudo=item.querySelector(".conteudo-acordeao");
+    var aberto=item.classList.contains("aberto");
+    document.querySelectorAll(".item-acordeao.aberto").forEach(function(outro){
+      outro.classList.remove("aberto");
+      outro.querySelector(".conteudo-acordeao").style.maxHeight=null;
+      outro.querySelector(".botao-acordeao").setAttribute("aria-expanded","false");
+    });
+    if(!aberto){
+      item.classList.add("aberto");
+      conteudo.style.maxHeight=conteudo.scrollHeight+"px";
+      botao.setAttribute("aria-expanded","true");
+    }
   });
 });
+document.getElementById("formConsulta").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var form=ev.target;
+  if(!form.checkValidity()){
+    form.reportValidity();
+    return;
+  }
+  form.style.display="none";
+  document.getElementById("formOk").style.display="block";
+});
 </script>
-</body></html>
+</body>
+</html>
